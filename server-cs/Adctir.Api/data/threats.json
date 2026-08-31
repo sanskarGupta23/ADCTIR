@@ -1,0 +1,60 @@
+[
+  {
+    "threat_id": "a0edb821-b480-48fe-98ac-23805c05ea66",
+    "status": "analyzed",
+    "url": "https://example.com/",
+    "domain": "example.com",
+    "indicators": {
+      "url": "https://example.com/",
+      "domain": "example.com",
+      "https_used": true,
+      "redirect_count": 0,
+      "has_login_form": false,
+      "suspicious_pattern": null,
+      "domain_age_days": null,
+      "indicator_description": null
+    },
+    "analysis": {
+      "risk_score": 0,
+      "risk_level": "Safe",
+      "reasons": [
+        "No suspicious indicators were detected"
+      ],
+      "evidence": [],
+      "domain_age_days": null,
+      "engine_version": "adctir-rules-1.0.0",
+      "analyzed_at": "2026-08-30T16:43:46.9229023\u002B00:00"
+    },
+    "explanation": null,
+    "reported_at": "2026-08-30T16:43:46.9239119\u002B00:00"
+  },
+  {
+    "threat_id": "7106d47c-2ae1-47bd-b0e5-2195dc1944d6",
+    "status": "analyzed",
+    "url": "https://web.whatsapp.com/",
+    "domain": "web.whatsapp.com",
+    "indicators": {
+      "url": "https://web.whatsapp.com/",
+      "domain": "web.whatsapp.com",
+      "https_used": true,
+      "redirect_count": 0,
+      "has_login_form": false,
+      "suspicious_pattern": null,
+      "domain_age_days": null,
+      "indicator_description": "Collected via ADCTIR browser extension (client-side, non-sensitive signals only)"
+    },
+    "analysis": {
+      "risk_score": 0,
+      "risk_level": "Safe",
+      "reasons": [
+        "No suspicious indicators were detected"
+      ],
+      "evidence": [],
+      "domain_age_days": null,
+      "engine_version": "adctir-rules-1.0.0",
+      "analyzed_at": "2026-08-30T17:08:35.0104566\u002B00:00"
+    },
+    "explanation": null,
+    "reported_at": "2026-08-30T17:08:35.0126310\u002B00:00"
+  }
+]

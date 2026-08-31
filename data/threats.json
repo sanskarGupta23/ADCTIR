@@ -1,0 +1,31 @@
+[
+  {
+    "threat_id": "f270c4b0-081e-44cf-949c-5f0d6d2ba100",
+    "status": "analyzed",
+    "url": "https://example.com/",
+    "domain": "example.com",
+    "indicators": {
+      "url": "https://example.com/",
+      "domain": "example.com",
+      "https_used": true,
+      "redirect_count": 0,
+      "has_login_form": false,
+      "suspicious_pattern": null,
+      "domain_age_days": null,
+      "indicator_description": null
+    },
+    "analysis": {
+      "risk_score": 0,
+      "risk_level": "Safe",
+      "reasons": [
+        "No suspicious indicators were detected"
+      ],
+      "evidence": [],
+      "domain_age_days": null,
+      "engine_version": "adctir-rules-1.0.0",
+      "analyzed_at": "2026-08-30T16:42:50.001Z"
+    },
+    "explanation": null,
+    "reported_at": "2026-08-30T16:42:50.001Z"
+  }
+]
