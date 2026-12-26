@@ -1,4 +1,32 @@
-# ADCTIR Browser Security Extension
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="ADCTIR — Chrome MV3 Browser Security Extension and ASP.NET Core (.NET 9) Threat-Analysis API" src="./assets/banner-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
+![Extension](https://img.shields.io/badge/Extension-Chrome%20MV3-0d9488?style=flat-square)
+![Backend](https://img.shields.io/badge/API-ASP.NET%20Core%20(.NET%209)-101c22?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-BM25%20%2B%20Citations-0d9488?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-68%20Offline%20xUnit-16a34a?style=flat-square)
+![Privacy](https://img.shields.io/badge/Privacy-No%20Passwords%20%2F%20Cookies-d97706?style=flat-square)
+
+</div>
+
+<br/>
+
+## Threat-Analysis &amp; Explanation Pipeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
+  <img alt="ADCTIR 5-step pipeline: Collect signals, Analyze (rules + optional RDAP), Retrieve (BM25 local Markdown), Explain (rules writer or optional LLM), Verify citations and save JSON report." src="./assets/pipeline-dark.svg" width="100%">
+</picture>
+
+<br/>
 
 ADCTIR is a Chrome Manifest V3 extension plus an ASP.NET Core threat-analysis API. A user manually scans the active page, reviews an explainable risk score, and can save a threat report for investigation.
 
