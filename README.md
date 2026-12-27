@@ -30,6 +30,42 @@
 
 ADCTIR is a Chrome Manifest V3 extension plus an ASP.NET Core threat-analysis API. A user manually scans the active page, reviews an explainable risk score, and can save a threat report for investigation.
 
+## Screenshots
+
+Captured from local development runs of the extension and ASP.NET Core API (cropped to remove browser chrome and empty margins; contents unmodified).
+
+### Local API Scan &amp; Health Check (`Suspicious · 47 / 100`)
+
+<p align="center">
+  <img alt="ADCTIR extension scanning local API health endpoint with RDAP enabled, reporting Suspicious 47 out of 100 with reasons for no HTTPS and raw IP host" src="./assets/screenshots/adctir-health-rdap-scan.png" width="100%">
+</p>
+
+*Extension connected to `http://127.0.0.1:5001` with `"rdap_enabled": true`, flagging an unencrypted raw-IP host (`adctir-rules-1.0.0`).*
+
+### Gemini-Backed Explanation Ready (`Explain this result`)
+
+<p align="center">
+  <img alt="ADCTIR extension with explain_enabled true and Gemini model provider active on /api/health, showing Explain this result and Report to ADCTIR buttons" src="./assets/screenshots/adctir-gemini-explain-ready.png" width="100%">
+</p>
+
+*Health endpoint reporting `"ai_generator": "model"`, `"ai_provider": "gemini"`, `"ai_model": "gemini-flash-latest"`, and `"ai_config_error": null`, enabling the **Explain this result** action.*
+
+### Controlled Login Demo — Mock Mode (`High-Risk · 62 / 100`)
+
+<p align="center">
+  <img alt="ADCTIR extension in offline mock mode scanning a controlled local Account Verification login page, reporting High-Risk 62 out of 100" src="./assets/screenshots/adctir-mock-high-risk.png" width="100%">
+</p>
+
+*Offline **mock mode** analyzing a controlled demonstration login form on HTTP, flagging unencrypted transport, password-field presence, and raw-IP host without reading form values.*
+
+### Extension Settings &amp; Privacy Notice
+
+<p align="center">
+  <img alt="ADCTIR Settings page showing offline demonstration mode toggle, analysis server URL input set to http://127.0.0.1:5001, Save/Clear buttons, and privacy summary" src="./assets/screenshots/adctir-settings.png" width="600">
+</p>
+
+*Configurable analysis server address, offline demonstration toggle, result reset control, and concise privacy disclosure.*
+
 ## Current capabilities
 
 - On-demand collection of non-sensitive page and URL signals
