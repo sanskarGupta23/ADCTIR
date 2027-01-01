@@ -297,3 +297,7 @@ The extension is plain JavaScript because Chrome runs nothing else. The backend 
 ## Production release
 
 The local MVP is complete, but public deployment requires infrastructure and credentials that are intentionally not stored here. Follow [DEPLOYMENT.md](DEPLOYMENT.md) to replace JSON storage, deploy behind HTTPS, add authentication/monitoring, connect licensed threat-intelligence feeds, review the AI provider choice and its data-retention terms, and publish through the Chrome Web Store.
+
+## Documentation & Report
+
+- [Semester Internship Report (PDF)](docs/reports/Semester_Internship_Report_2026.pdf) — faculty-checked report (September 2026); Chapter 5.4 documents ADCTIR's extension UI, ASP.NET Core 9 API, BM25 retrieval/citation layer, offline demonstration mode, and test suite.
